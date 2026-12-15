@@ -11,7 +11,7 @@
   "band_prev_NKD=F": 58000,
   "band_prev_USDJPY=X": 160,
   "band_prev_^DJI": 48000,
-  "band_prev_^IXIC": 23500,
+  "band_prev_^IXIC": 23000,
   "band_prev_000001.SS": 3600,
   "futures_base_NKD=F_2026-05-29": 65815.0,
   "futures_base_NKD=F_2026-05-30": 66300.0,
@@ -443,5 +443,6 @@
   "futures_base_NKD=F_2026-12-11": 58620.0,
   "range_USDJPY=X_1_2026-12-11_cash": "2026-12-10T20:50:23.103076+00:00",
   "range_^N225_1000_2026-12-12_cash": "2026-12-12T03:41:33.918614+00:00",
-  "futures_base_NKD=F_2026-12-14": 58840.0
+  "futures_base_NKD=F_2026-12-14": 58840.0,
+  "futures_base_NKD=F_2026-12-15": 58425.0
 }
