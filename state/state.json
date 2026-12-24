@@ -8,7 +8,7 @@
   "000001.SS_4000": "2026-05-27T23:04:20.025387+00:00",
   "milestone_USDJPY=X_150": "2026-05-27T23:04:21.155762+00:00",
   "futures_base_NKD=F_2026-05-28": 65190.0,
-  "band_prev_NKD=F": 60000,
+  "band_prev_NKD=F": 61000,
   "band_prev_USDJPY=X": 160,
   "band_prev_^DJI": 50000,
   "band_prev_^IXIC": 25000,
@@ -457,5 +457,6 @@
   "futures_base_NKD=F_2026-12-22": 61465.0,
   "fetch_error_2026-12-22_10": "2026-12-22T01:42:56.535148+00:00",
   "futures_base_NKD=F_2026-12-23": 60725.0,
-  "futures_base_NKD=F_2026-12-24": 60860.0
+  "futures_base_NKD=F_2026-12-24": 60860.0,
+  "futures_base_NKD=F_2026-12-25": 61150.0
 }
