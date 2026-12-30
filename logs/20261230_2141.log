@@ -1,0 +1,16 @@
+$NKD=F: possibly delisted; no price data found  (period=1d)
+$NKD=F: possibly delisted; no price data found  (period=1d)
+$NKD=F: possibly delisted; no price data found  (period=5d)
+$NKD=F: possibly delisted; no price data found  (period=1d)
+[SKIP] 日経平均: 時間外
+[SKIP] NKD=F: データ取得失敗
+[INFO] ドル円: 162.39円 (前日比-0.19円)
+[INFO] ダウ平均: 49,963ドル (前日比-493ドル)
+[ALERT] ダウ平均 下落 50,000ドルを割り込む → 49,963ドル（前日比-493ドル）
+[INFO] NASDAQ総合指数: 24,727ポイント (前日比-209ポイント)
+[INFO] 上海総合指数: 3,584ポイント (前日比+21ポイント)
+[INFO] CB check ダウ平均: 前日比-0.98%
+[INFO] CB check NASDAQ総合指数: 前日比-0.84%
+[INFO] 値幅 ドル円: 1円
+[SENT] エラーメール: ['日経平均先物']
+[SENT] 【アラート】ダウ平均 下落 50,000ドルを割り込む → 49,963ドル（前日比-493ドル）
